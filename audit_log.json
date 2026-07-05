@@ -1,0 +1,58 @@
+[
+    {
+        "timestamp": "2026-07-05T03:43:42.635300Z",
+        "configuration": {
+            "requested_length": 18,
+            "allocated_pool_size": 94
+        },
+        "telemetry": {
+            "entropy_bits": 117.98,
+            "security_tier": "Strong"
+        },
+        "security_integrity": {
+            "sha256_hash": "7e5f8cd4d25c75026b2ee9d0593b50da5b07595b0285924b1106e84ea9083388"
+        }
+    },
+    {
+        "timestamp": "2026-07-05T03:49:16.874478Z",
+        "configuration": {
+            "requested_length": 24,
+            "allocated_pool_size": 88
+        },
+        "telemetry": {
+            "entropy_bits": 155.03,
+            "security_tier": "Ultra-Secure"
+        },
+        "security_integrity": {
+            "sha256_hash": "939eb33cd9fd6b1eea6e3c2d2e9d715370a4ee7b243fbdb974ad1b3f84349bda"
+        }
+    },
+    {
+        "timestamp": "2026-07-05T03:49:42.119299Z",
+        "configuration": {
+            "requested_length": 32,
+            "allocated_pool_size": 94
+        },
+        "telemetry": {
+            "entropy_bits": 209.75,
+            "security_tier": "Ultra-Secure"
+        },
+        "security_integrity": {
+            "sha256_hash": "9cad1dc328ad8d567295035fa2069de063c81dcb7274f2fedefc2afaa583f3e8"
+        }
+    },
+    {
+        "timestamp": "2026-07-05T03:50:03.993296Z",
+        "configuration": {
+            "requested_length": 20,
+            "allocated_pool_size": 88
+        },
+        "telemetry": {
+            "entropy_bits": 129.19,
+            "security_tier": "Ultra-Secure"
+        },
+        "security_integrity": {
+            "sha256_hash": "d8b3ffc51ddb32af43b737d5729442155c4d148391b0f1cbec60bdd139319cef"
+        }
+    }
+]
